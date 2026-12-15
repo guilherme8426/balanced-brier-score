@@ -1,0 +1,19 @@
+# Results: generated locally, never committed
+resources/output/
+analysis/output_calibracao/
+analysis/graficos/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+env/
+venv/
+.venv/
+
+# Secrets and editor files
+.env
+*.key
+*.log
+.vscode/

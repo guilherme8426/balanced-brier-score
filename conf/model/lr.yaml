@@ -1,0 +1,17 @@
+type: traditional
+model_tag: lr
+
+training_args:
+  n_jobs: 10
+  cv: 10 # cross-validation / grid search
+  tuning_params:
+    C: [0.125, 0.5, 1, 2, 8, 32, 128, 512, 2048, 8192]
+
+text_representation: tfidf
+load_representation: True
+# How the TF-IDF features were built: scikit-learn's standard stopword list,
+# keeping only terms that appear in at least two documents
+rep_parameters:
+  remove_stopword: True
+  min_df: 2
+  norm: l2

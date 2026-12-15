@@ -1,0 +1,4 @@
+dataset: twitter
+nfolds: 10
+has_validation: 1
+VALIDATION_SIZE_FOR_LOSS: 0.1
